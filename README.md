@@ -10,7 +10,7 @@ A from-scratch Python implementation of image edge detection using **central fin
 
 ## Approach
 
-Implemented end-to-end in [`OutlineDetection.py`](OutlineDetection.py):
+Implemented an end-to-end in [`OutlineDetection.py`](OutlineDetection.py):
 
 - **Manual Grayscale Conversion (`rgb_to_gray`):** Converts each pixel to an 8-bit grayscale value (`np.uint8`) using NTSC perceptual luminance weights (`0.2989`, `0.5870`, `0.1140`).
 - **Taylor Series Central-Difference Gradients (`edge_detection`):** Approximates first-order spatial derivatives across interior pixels (`1..H-2`, `1..W-2`) via central differences:
