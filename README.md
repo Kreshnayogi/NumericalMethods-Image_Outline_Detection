@@ -1,6 +1,6 @@
 # Image Edge Detection Using Taylor Series
 
-A from-scratch Python implementation of image edge detection using **central finite-difference approximations** derived from Taylor series expansions—alongside a manual **NTSC weighted grayscale** converter—without relying on built-in edge detectors such as Canny or Sobel.
+A Python implementation of image edge detection using **central finite-difference approximations** derived from Taylor series expansions—alongside a manual **NTSC weighted grayscale** converter—without relying on built-in edge detectors such as Canny or Sobel.
 
 ## Visual Output (`612 × 464` Sample)
 
